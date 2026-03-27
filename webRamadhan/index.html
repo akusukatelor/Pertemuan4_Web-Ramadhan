@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Ramadhan</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="decorations">
+        <i class="fas fa-moon lantern" style="top: 10%; left: 8%;"></i>
+        <i class="fas fa-star lantern" style="top: 20%; right: 10%; animation-delay: 1s;"></i>
+        <i class="fas fa-fan lantern" style="bottom: 15%; left: 15%; animation-delay: 0.5s;"></i>
+    </div>
+
+    <main class="container d-flex align-items-center justify-content-center min-vh-100">
+        <div class="row justify-content-center w-100">
+            <div class="col-md-8 col-lg-6">
+                <div class="hero-card shadow-lg">
+                    <div class="badge-ramadan mb-3">Bulan Penuh Berkah</div>
+                    <p class="arabic-text">رمضان كريم</p>
+                    <h1 class="display-5 fw-bold mb-3">Selamat Menunaikan Ibadah Puasa</h1>
+                    <p class="lead mb-4 opacity-75">Semoga Ramadan tahun ini membawa kedamaian, kesehatan, dan kebahagiaan bagi kita semua.</p>
+                    
+                    <div class="gift-box mb-4">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2614/2614435.png" alt="Ramadan Gift" class="img-fluid floating-img">
+                    </div>
+
+                    <button class="btn thr-button" id="btnSurprise">
+                        <span class="btn-text">MAU THR KAGAAA</span>
+                        <i class="fas fa-coins ms-2"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="thrModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center">
+                <div class="modal-body p-5">
+                    <div class="success-icon mb-4">
+                        <i class="fas fa-wallet fa-4x text-success pulse"></i>
+                    </div>
+                    <p class="fs-5 text-secondary">Selamat anda mendapatkan THR</p>
+                    <button type="button" class="btn btn-dark w-100 rounded-pill py-2" data-bs-dismiss="modal">Terima Kasih!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
